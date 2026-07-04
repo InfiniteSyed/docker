@@ -16,7 +16,7 @@ pipeline {
 
       steps {
 
-        sh docker build -t mywebsite:v1 
+        sh 'docker build -t mywebsite:v1 .'
     
       }
     }
@@ -25,7 +25,7 @@ pipeline {
 
       steps {
 
-        sh docker images 
+        sh 'docker images'
 
       }
     }
